@@ -1,0 +1,14 @@
+Date,Amount,Category,Description
+01-01-2024, 5000, I, Salary
+05-01-2024, 2000, I, Freelance
+15-02-2024, 1500, I, Part-time
+01-03-2024, 5000, I, Salary
+10-04-2024, 3000, I, Bonus
+02-01-2024, 800, E, Groceries
+06-01-2024, 1200, E, Shopping
+20-02-2024, 500, E, Transport
+05-03-2024, 1000, E, Rent
+12-04-2024, 700, E, Food
+25-05-2024, 1500, E, Travel
+10-06-2024, 400, E, Snacks
+18-07-2024, 2000, E, Electronics
